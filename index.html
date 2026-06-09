@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terra do Futuro</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(to right,#2e7d32,#66bb6a);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin:20px 0;
+    font-size:1.2rem;
+}
+
+button{
+    background:white;
+    color:#2e7d32;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#2e7d32;
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:280px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+img{
+    width:100%;
+    border-radius:10px;
+}
+
+ul{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Terra do Futuro</h1>
+    <p>Tecnologia e sustentabilidade transformando o agronegócio.</p>
+    <button onclick="mostrarMensagem()">Saiba Mais</button>
+</header>
+
+<section>
+    <h2>Por que precisamos mudar?</h2>
+
+    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1200" alt="Agricultura">
+
+    <p style="margin-top:20px;">
+        O aumento da população exige mais produção de alimentos. A tecnologia ajuda os agricultores a produzir mais, economizando recursos naturais e protegendo o meio ambiente.
+    </p>
+</section>
+
+<section>
+    <h2>Soluções Tecnológicas</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🚜 Agricultura de Precisão</h3>
+            <p>Uso de sensores e GPS para melhorar a produção e reduzir desperdícios.</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Irrigação Inteligente</h3>
+            <p>Controla o uso da água de forma eficiente.</p>
+        </div>
+
+        <div class="card">
+            <h3>🛰️ Drones no Campo</h3>
+            <p>Monitoram plantações e ajudam no combate a pragas.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Curiosidades</h2>
+
+    <ul>
+        <li>O Brasil está entre os maiores produtores agrícolas do mundo.</li>
+        <li>Drones ajudam a monitorar grandes áreas rurais.</li>
+        <li>Sensores podem reduzir o desperdício de água.</li>
+        <li>A tecnologia aumenta a produtividade sem prejudicar a natureza.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Produzir Hoje Pensando no Amanhã</h2>
+
+    <p>
+        A união entre agricultura e tecnologia permite produzir alimentos de forma mais sustentável, garantindo recursos para as futuras gerações.
+    </p>
+</section>
+
+<footer>
+    Projeto desenvolvido para o Concurso Agrinho 2026.
+</footer>
+
+<script>
+function mostrarMensagem(){
+    alert("A tecnologia pode transformar o futuro da agricultura!");
+}
+</script>
+
+</body>
+</html>
